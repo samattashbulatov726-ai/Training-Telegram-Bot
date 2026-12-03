@@ -5,13 +5,22 @@
 ## Структура проекта
 
 ```text
-├── data/
-│   └── raw/
-│       └── ufa_2026.csv      # Исходные данные погоды
+│
 ├── analytics/
-│   └── figures/              # Папка для сохранения графиков
-├── analyze.py                # Скрипт анализа и визуализации
-└── README.md
+    └── figures/
+│
+├── data/raw
+│
+├── scripts/
+    └── download_data.py
+│
+├── analiz_pogody_ufa_2026_github_csv.ipynb
+│
+├── README.md
+│
+├── requirements.txt
+│
+└── .gitignore
 ```
 
 ## Как запустить

@@ -8,8 +8,10 @@
 │
 ├── analytics/
     └── figures/
+    └── analyze.py
 │
 ├── data/raw
+    └── ufa_2026.csv
 │
 ├── scripts/
     └── download_data.py

@@ -1,0 +1,20 @@
+# Telegram-бот и зависимости
+aiogram>=3.15,<4
+
+# HTTP-клиент для Open-Meteo
+requests>=2.31
+
+# База данных и ORM
+SQLAlchemy>=2.0,<3
+psycopg[binary]>=3.2
+
+# Конфигурация из .env
+python-dotenv>=1.0
+
+# Планировщик утренней рассылки
+APScheduler>=3.10,<4
+
+# Аналитика и график за неделю
+pandas>=2.2
+numpy>=1.26
+matplotlib>=3.8

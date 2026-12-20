@@ -90,29 +90,3 @@ python main.py
 
 Таблицы в базе создаются сами при старте (`init_db()`).
 
-## Проверка
-
-- В Telegram: `/start`, `/now`, `/today`, `/tomorrow`, `/week`, `/settings`.
-- Утренняя рассылка: временно добавь в `SEND_TIMES` (в `keyboards.py`) время
-  на пару минут вперёд по Уфе, выбери его в `/settings` и дождись сообщения.
-  После проверки верни список `["06:00", "07:00", "08:00", "09:00"]`.
-
-## Возможные проблемы
-
-| Симптом | Причина и решение |
-|---|---|
-| `python` открывает Microsoft Store | Это заглушка Windows. Используй `py` вместо `python`. |
-| `set-ExecutionPolicy` ругается при активации venv | Выполни `Set-ExecutionPolicy -Scope Process Bypass` и повтори. |
-| `OperationalError: database "weather_bot" does not exist` | База не создана — выполни шаг 1 из «Настройки». |
-| `RuntimeError: DATABASE_URL не задан` | Нет файла `.env` или в нём пустая строка `DATABASE_URL`. |
-| `could not translate host name` / отказ в доступе | Неверный пароль в `DATABASE_URL` или служба PostgreSQL остановлена. |
-
-## Соответствие критериям проектной работы
-
-| Критерий | Где реализовано |
-|---|---|
-| Стороннее API (не Telegram) | `weather.py` — Open-Meteo |
-| БД / ORM | `database.py` — SQLAlchemy 2, таблицы `users` и `weather_days` |
-| Аналитика numpy/pandas/matplotlib | `stats.py` — сводка и график за неделю |
-| Украшение программы (кнопки) | `keyboards.py` — reply- и inline-клавиатуры |
-| Архитектура > 500 строк | 10 модулей с разделением ответственности |

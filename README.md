@@ -88,5 +88,4 @@ pip install -r requirements.txt
 python main.py
 ```
 
-Таблицы в базе создаются сами при старте (`init_db()`).
 

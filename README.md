@@ -85,7 +85,7 @@ pip install -r requirements.txt
 ## Запуск
 
 ```powershell
-python main.py
+запустить start.bat
 ```
 
 
